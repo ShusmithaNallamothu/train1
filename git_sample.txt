@@ -1,0 +1,11 @@
+What is Version Control?
+
+Version control is a system that tracks changes to files over time so you can:
+
+See who changed what and when
+
+Go back to earlier versions if something breaks
+
+Work with multiple people on the same project without conflicts
+
+Think of it like Google Docs history, but for code and files.
